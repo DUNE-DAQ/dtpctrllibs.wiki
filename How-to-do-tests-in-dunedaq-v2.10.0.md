@@ -3,10 +3,9 @@
 git clone git@github.com:DUNE-DAQ/dtpcontrols.git
 git clone git@github.com:DUNE-DAQ/dtpctrllibs.git
 ```
-
-1. Compile
+2. Compile
 ```
-dbt-buid.py
+dbt-build.py
 ```
 
 
